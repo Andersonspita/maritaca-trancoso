@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 72" role="img" aria-label="Maritaca Restaurante &amp; Pizzaria — Trancoso">
+  <!-- Stylized Maritaca green parrot emblem perched on branch -->
+  <g transform="translate(8, 6)">
+    <circle cx="28" cy="28" r="26" fill="#1C4D36"/>
+    <!-- Stylized parrot silhouette in crisp porcelain + crimson beak -->
+    <path d="M 33 15 C 27 12, 20 16, 18 23 C 16 30, 18 39, 25 45 L 22 50 L 29 47 C 35 43, 39 34, 37 25 C 36 21, 35 17, 33 15 Z" fill="#FAF8F3"/>
+    <!-- Wing curve -->
+    <path d="M 22 25 C 27 25, 32 30, 31 39" fill="none" stroke="#1C4D36" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Beak in brick-oven crimson -->
+    <path d="M 33 17 C 38 17, 41 20, 39 24 C 37 22, 35 22, 33 22 Z" fill="#D9533F"/>
+    <!-- Eye -->
+    <circle cx="29" cy="19.5" r="1.7" fill="#1C4D36"/>
+  </g>
+  <!-- Editorial Serif Wordmark -->
+  <text x="72" y="38" fill="#1C4D36" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="0.5">Maritaca</text>
+  <text x="73" y="54" fill="#B83B2A" font-family="'Plus Jakarta Sans', -apple-system, Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="2.4">RESTAURANTE · PIZZARIA</text>
+</svg>

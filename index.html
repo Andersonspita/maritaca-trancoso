@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maritaca Restaurante & Pizzaria — 25 Anos em Trancoso</title>
+  <meta name="description" content="Há 25 anos em Trancoso, o Maritaca Restaurante & Pizzaria une forno a lenha central, pizzas artesanais de massa fina e cozinha mediterrânea na Rua do Telégrafo, 388." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-maritaca.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-ribbon" data-i18n="ribbon">Forno a Lenha · Terça a Domingo, 18h45 às 00h00 · Rua do Telégrafo, 388</div>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a href="#topo" aria-label="Maritaca Restaurante & Pizzaria">
+        <img class="brand-img" src="assets/logo-maritaca.svg" alt="Maritaca Restaurante & Pizzaria" width="260" height="72" />
+      </a>
+
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="#cardapio" data-i18n="navMenu">Cardápio</a>
+        <a href="#historia" data-i18n="navStory">25 Anos</a>
+        <a href="#visite" data-i18n="navVisit">Localização</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="tel:+557336681702" class="call-pill nowrap" data-i18n="callBtn">Ligar · Reservas</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- ASYMMETRIC MAGAZINE COLLAGE HERO -->
+    <section class="hero">
+      <div class="wrap hero-layout">
+        <div class="hero-editorial">
+          <span class="hero-kicker" data-i18n="heroKicker">Tradição desde 1999 · A passos do Quadrado</span>
+          <h1 class="hero-title" data-i18n-html="heroTitle">25 anos de <em>forno a lenha</em> na esquina mais charmosa de Trancoso.</h1>
+          <p class="hero-desc" data-i18n="heroDesc">
+            Em frente à Praça Canto Verde, o Maritaca reúne o forno a lenha bem no centro do salão, grandes sofás acolhedores, pizzas artesanais de massa fina e cozinha mediterrânea.
+          </p>
+          <div class="hero-actions">
+            <a href="#cardapio" class="btn btn-emerald" data-i18n="ctaMenu">Ver cardápio do forno</a>
+            <a href="#visite" class="btn btn-outline" data-i18n="ctaMap">Como chegar</a>
+          </div>
+          <div class="hero-badges">
+            <span class="badge-chip nowrap" data-i18n="b1">4,0 ★ (559 avaliações)</span>
+            <span class="badge-chip" data-i18n="b2">Forno a lenha central</span>
+            <span class="badge-chip" data-i18n="b3">Pizzas &amp; Mediterrânea</span>
+          </div>
+        </div>
+
+        <div class="collage">
+          <span class="stamp-25 nowrap" data-i18n="stamp">25 Anos · Trancoso</span>
+          <figure class="collage-card">
+            <img src="assets/pizza-forno.jpg" alt="Pizza artesanal no forno a lenha do Maritaca Trancoso" width="960" height="720" />
+            <figcaption data-i18n="cap1">Massa artesanal assada na lenha</figcaption>
+          </figure>
+          <figure class="collage-card collage-card--offset">
+            <img src="assets/jardim-maritaca.jpg" alt="Jardim e salão iluminado do Maritaca na Rua do Telégrafo em Trancoso" width="960" height="720" />
+            <figcaption data-i18n="cap2">Jardim e salão na Rua do Telégrafo</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRINTED OSTERIA MENU BOARD -->
+    <section class="menu-section" id="cardapio">
+      <div class="wrap">
+        <span class="section-kicker" data-i18n="menuKicker">Cardápio da Casa</span>
+        <h2 class="section-title" data-i18n="menuTitle">Do forno a lenha às mesas do jardim.</h2>
+        <p class="section-lead" data-i18n="menuLead">
+          Escolha uma categoria para explorar nossas pizzas artesanais, antepastos clássicos, massas mediterrâneas e carta de drinks.
+        </p>
+
+        <div class="filter-strip" role="tablist" aria-label="Categorias do cardápio">
+          <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="fAll">Todos</button>
+          <button type="button" class="filter-btn" data-filter="pizza" data-i18n="fPizza">Pizzas no Forno</button>
+          <button type="button" class="filter-btn" data-filter="starters" data-i18n="fStarters">Antepastos</button>
+          <button type="button" class="filter-btn" data-filter="pasta" data-i18n="fPasta">Massas &amp; Mar</button>
+          <button type="button" class="filter-btn" data-filter="drinks" data-i18n="fDrinks">Doces &amp; Bar</button>
+        </div>
+
+        <div class="osteria-board">
+          <div class="osteria-grid">
+            <article class="menu-item" data-cat="starters">
+              <div class="item-header">
+                <div class="item-left"><span class="item-num">01</span><span class="item-title" data-i18n="m1Title">Crostata de Sal &amp; Alecrim</span></div>
+                <span class="item-badge nowrap" data-i18n="m1Badge">Clássico da entrada</span>
+              </div>
+              <p class="item-desc" data-i18n="m1Desc">Massa finíssima e crocante assada na lenha com azeite extravirgem, alecrim fresco e flor de sal.</p>
+            </article>
+
+            <article class="menu-item" data-cat="starters">
+              <div class="item-header">
+                <div class="item-left"><span class="item-num">02</span><span class="item-title" data-i18n="m2Title">Burrata com Tomates Assados</span></div>
+                <span class="item-badge nowrap" data-i18n="m2Badge">Antepasto</span>
+              </div>
+              <p class="item-desc" data-i18n="m2Desc">Burrata cremosa servida com pesto de manjericão fresco, tomates confitados e pão da casa.</p>
+            </article>
+
+            <article class="menu-item" data-cat="pizza">
+              <div class="item-header">
+                <div class="item-left"><span class="item-num">03</span><span class="item-title" data-i18n="m3Title">Pizza Margherita di Bufala</span></div>
+                <span class="item-badge nowrap" data-i18n="m3Badge">Forno a lenha</span>
+              </div>
+              <p class="item-desc" data-i18n="m3Desc">Molho de tomate pelado italiano, mozzarella de búfala fresca, manjericão e fio de azeite.</p>
+            </article>
+
+            <article class="menu-item" data-cat="pizza">
+              <div class="item-header">
+                <div class="item-left"><span class="item-num">04</span><span class="item-title" data-i18n="m4Title">Pizza Maritaca Especial</span></div>
+                <span class="item-badge nowrap" data-i18n="m4Badge">Assinatura</span>
+              </div>
+              <p class="item-desc" data-i18n="m4Desc">A receita que leva o nome da casa: ingredientes mediterrâneos selecionados sobre massa leve e crocante.</p>
+            </article>
+
+            <article class="menu-item" data-cat="pizza">
+              <div class="item-header">
+                <div class="item-left"><span class="item-num">05</span><span class="item-title" data-i18n="m5Title">Pizza Parma &amp; Rúcula Selvagem</span></div>
+                <span class="item-badge nowrap" data-i18n="m5Badge">Mais pedida</span>
+              </div>
+              <p class="item-desc" data-i18n="m5Desc">Presunto de Parma fatiado fino, rúcula fresca e lascas de parmesão grana.</p>
+            </article>
+
+            <article class="menu-item" data-cat="pizza">
+              <div class="item-header">
+                <div class="item-left"><span class="item-num">06</span><span class="item-title" data-i18n="m6Title">Pizza Quattro Formaggi &amp; Mel</span></div>
+                <span class="item-badge nowrap" data-i18n="m6Badge">Artesanal</span>
+              </div>
+              <p class="item-desc" data-i18n="m6Desc">Combinação equilibrada de quatro queijos curados finalizados no calor do forno a lenha.</p>
+            </article>
+
+            <article class="menu-item" data-cat="pasta">
+              <div class="item-header">
+                <div class="item-left"><span class="item-num">07</span><span class="item-title" data-i18n="m7Title">Tagliolini aos Frutos do Mar</span></div>
+                <span class="item-badge nowrap" data-i18n="m7Badge">Mediterrânea</span>
+              </div>
+              <p class="item-desc" data-i18n="m7Desc">Massa artesanal salteada com camarões da costa, tomates-cereja, vinho branco e ervas frescas.</p>
+            </article>
+
+            <article class="menu-item" data-cat="pasta">
+              <div class="item-header">
+                <div class="item-left"><span class="item-num">08</span><span class="item-title" data-i18n="m8Title">Risoto de Camarão &amp; Limão Siciliano</span></div>
+                <span class="item-badge nowrap" data-i18n="m8Badge">Cozinha</span>
+              </div>
+              <p class="item-desc" data-i18n="m8Desc">Arroz arbóreo cremoso com camarões grelhados e toque cítrico de limão siciliano.</p>
+            </article>
+
+            <article class="menu-item" data-cat="drinks">
+              <div class="item-header">
+                <div class="item-left"><span class="item-num">09</span><span class="item-title" data-i18n="m9Title">Tiramisù Clássico da Casa</span></div>
+                <span class="item-badge nowrap" data-i18n="m9Badge">Sobremesa</span>
+              </div>
+              <p class="item-desc" data-i18n="m9Desc">Camadas de mascarpone aerado, biscoito embebido em café espresso e cacau baiano.</p>
+            </article>
+
+            <article class="menu-item" data-cat="drinks">
+              <div class="item-header">
+                <div class="item-left"><span class="item-num">10</span><span class="item-title" data-i18n="m10Title">Aperol Spritz &amp; Caipirinhas Tropicais</span></div>
+                <span class="item-badge nowrap" data-i18n="m10Badge">Bar &amp; Vinhos</span>
+              </div>
+              <p class="item-desc" data-i18n="m10Desc">Drinks refrescantes, frutas da estação e carta de vinhos selecionados para a noite de Trancoso.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMERALD STORY BAND -->
+    <section class="story-band" id="historia">
+      <div class="wrap">
+        <span class="section-kicker" data-i18n="storyKicker">Nossa História</span>
+        <h2 class="section-title" data-i18n="storyTitle">O encontro de amigos em volta do fogo.</h2>
+        <p class="section-lead" data-i18n="storyLead">
+          Há mais de 25 anos, o Maritaca é parada obrigatória para quem busca uma noite descontraída, acolhedora e memorável a poucos passos do Quadrado.
+        </p>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <h3 data-i18n="p1Title">Forno a Lenha no Centro</h3>
+            <p data-i18n="p1Text">O coração do salão: pizzas assadas na hora em alta temperatura, com borda dourada e massa leve.</p>
+          </article>
+          <article class="pillar-card">
+            <h3 data-i18n="p2Title">Sofás &amp; Clima Trancosense</h3>
+            <p data-i18n="p2Text">Rusticidade e conforto em perfeita harmonia — ideal para casais, famílias e mesas grandes de amigos.</p>
+          </article>
+          <article class="pillar-card">
+            <h3 data-i18n="p3Title">25 Anos de Tradição</h3>
+            <p data-i18n="p3Text">Referência clássica na gastronomia de Trancoso, unindo a tradição italiana ao ritmo acolhedor da Bahia.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT & EMBEDDED GOOGLE MAPS -->
+    <section class="visit-section" id="visite">
+      <div class="wrap">
+        <span class="section-kicker" data-i18n="visitKicker">Visite o Maritaca</span>
+        <h2 class="section-title" data-i18n="visitTitle">Rua do Telégrafo, 388 — Trancoso.</h2>
+        <p class="section-lead" data-i18n="visitLead">Em frente à Praça Canto Verde, a poucos minutos a pé do Quadrado histórico.</p>
+
+        <div class="visit-grid">
+          <div class="visit-cards">
+            <div class="v-card">
+              <h3 data-i18n="vAddrH">Endereço</h3>
+              <p data-i18n="vAddr1">Rua do Telégrafo, 388 — Centro / Próximo ao Quadrado</p>
+              <p data-i18n="vAddr2">Trancoso, Porto Seguro — BA · CEP 45818-000</p>
+            </div>
+            <div class="v-card">
+              <h3 data-i18n="vHoursH">Funcionamento</h3>
+              <p data-i18n="vHours1">Terça a Domingo: 18h45 às 00h00</p>
+              <p data-i18n="vHours2">Segunda-feira: Fechado</p>
+            </div>
+            <div class="v-card">
+              <h3 data-i18n="vContactH">Telefone &amp; Instagram</h3>
+              <div class="contact-row">
+                <a href="tel:+557336681702" class="contact-chip nowrap">(73) 3668-1702</a>
+                <a href="https://www.instagram.com/maritacatrancoso/" target="_blank" rel="noopener noreferrer" class="contact-chip nowrap">@maritacatrancoso</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-box">
+            <iframe
+              class="map-iframe"
+              title="Mapa — Maritaca Restaurante & Pizzaria, Trancoso"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Restaurante%20e%20Pizzaria%20Maritaca%2C%20Rua%20do%20Tel%C3%A9grafo%20388%2C%20Trancoso%20BA&t=&z=17&ie=UTF8&iwloc=&output=embed"
+            ></iframe>
+            <div class="map-bar">
+              <span data-i18n="mapLabel">Rua do Telégrafo, 388 — Trancoso, BA</span>
+              <a
+                class="nowrap"
+                href="https://www.google.com/maps/search/?api=1&query=Restaurante+e+Pizzaria+Maritaca+Rua+do+Telegrafo+388+Trancoso+BA"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="mapLink"
+              >Abrir no Google Maps →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <img class="footer-logo" src="assets/logo-maritaca.svg" alt="Maritaca Restaurante & Pizzaria" width="260" height="72" />
+      <p class="footer-meta" data-i18n="footerMeta">Rua do Telégrafo, 388 · Trancoso, Porto Seguro — BA · Ter–Dom 18h45–00h</p>
+      <p class="footer-credit" data-i18n="footerCredit">Demonstração comercial exclusiva desenvolvida por Anderson de Souza Pita.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

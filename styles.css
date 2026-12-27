@@ -1,0 +1,655 @@
+:root {
+  --porcelain: #faf8f3;
+  --porcelain-2: #f1ede4;
+  --emerald: #1c4d36;
+  --emerald-deep: #133726;
+  --crimson: #b83b2a;
+  --crimson-soft: rgba(184, 59, 42, 0.1);
+  --wood: #7d5435;
+  --ink: #1e1c19;
+  --muted: #5a554c;
+  --line: rgba(30, 28, 25, 0.13);
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--porcelain);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  background: var(--porcelain);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+.nowrap {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* =========================================================
+   TOP RIBBON + LIGHT PORCELAIN HEADER
+   ========================================================= */
+.top-ribbon {
+  background: var(--emerald);
+  color: var(--porcelain);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-align: center;
+  padding: 7px 14px;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(250, 248, 243, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.brand-img {
+  height: 44px;
+  width: auto;
+}
+
+.header-nav {
+  display: none;
+  align-items: center;
+  gap: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.header-nav a:hover {
+  color: var(--emerald);
+}
+
+.header-tools {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.lang-btn {
+  border: 0;
+  background: transparent;
+  padding: 6px 9px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.lang-btn[aria-pressed='true'] {
+  background: var(--emerald);
+  color: var(--porcelain);
+}
+
+.call-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 13px;
+  border-radius: 6px;
+  background: var(--crimson);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.call-pill:hover {
+  background: #9c2f20;
+}
+
+/* =========================================================
+   ASYMMETRIC MAGAZINE COLLAGE HERO
+   ========================================================= */
+.hero {
+  padding: 28px 0 46px;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.hero-editorial {
+  border-left: 4px solid var(--emerald);
+  padding-left: 18px;
+}
+
+.hero-kicker {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  margin: 0 0 14px;
+  font-family: var(--font-serif);
+  font-size: clamp(2.15rem, 7.6vw, 3.65rem);
+  font-weight: 700;
+  line-height: 1.07;
+  color: var(--ink);
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--emerald);
+  font-weight: 600;
+}
+
+.hero-desc {
+  margin: 0 0 22px;
+  font-size: 15.5px;
+  color: var(--muted);
+  max-width: 48ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.2s var(--ease), background 0.2s;
+}
+
+.btn-emerald {
+  background: var(--emerald);
+  color: var(--porcelain);
+}
+
+.btn-emerald:hover {
+  background: var(--emerald-deep);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  border-color: var(--emerald);
+  color: var(--emerald);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: rgba(28, 77, 54, 0.07);
+}
+
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge-chip {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 11px;
+  border-radius: 6px;
+  background: var(--porcelain-2);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+
+/* 2-Photo Staggered Collage */
+.collage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: start;
+}
+
+.collage-card {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(30, 28, 25, 0.08);
+}
+
+.collage-card--offset {
+  margin-top: 22px;
+}
+
+.collage-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.collage-card figcaption {
+  padding: 9px 11px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.stamp-25 {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  background: var(--crimson);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 18px rgba(184, 59, 42, 0.3);
+}
+
+/* =========================================================
+   OSTERIA PRINTED MENU BOARD (Filterable 2-Column Ledger)
+   ========================================================= */
+.menu-section {
+  padding: 52px 0;
+  border-top: 1px solid var(--line);
+  background: #fff;
+}
+
+.section-kicker {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--crimson);
+  margin-bottom: 6px;
+}
+
+.section-title {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.9rem, 6vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.section-lead {
+  margin: 0 0 22px;
+  font-size: 15px;
+  color: var(--muted);
+  max-width: 54ch;
+}
+
+.filter-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.filter-btn {
+  border: 1px solid var(--line);
+  background: var(--porcelain);
+  color: var(--ink);
+  padding: 9px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.filter-btn.is-active {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: var(--porcelain);
+}
+
+.osteria-board {
+  border: 2px solid var(--emerald);
+  border-radius: 14px;
+  padding: 20px;
+  background: var(--porcelain);
+}
+
+.osteria-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.menu-item {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.menu-item.is-hidden {
+  display: none;
+}
+
+.item-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.item-left {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.item-num {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--crimson);
+}
+
+.item-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.item-badge {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--emerald);
+  background: rgba(28, 77, 54, 0.1);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.item-desc {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+/* =========================================================
+   EMERALD STORY BAND — O FORNO NO CENTRO DO SALÃO
+   ========================================================= */
+.story-band {
+  background: var(--emerald);
+  color: var(--porcelain);
+  padding: 52px 0;
+}
+
+.story-band .section-kicker {
+  color: #f3c16c;
+}
+
+.story-band .section-lead {
+  color: rgba(250, 248, 243, 0.82);
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.pillar-card {
+  padding: 18px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(250, 248, 243, 0.16);
+}
+
+.pillar-card h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-serif);
+  font-size: 21px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.pillar-card p {
+  margin: 0;
+  font-size: 14px;
+  color: rgba(250, 248, 243, 0.84);
+}
+
+/* =========================================================
+   VISIT & GOOGLE MAPS EMBED
+   ========================================================= */
+.visit-section {
+  padding: 52px 0;
+  background: var(--porcelain);
+}
+
+.visit-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.visit-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.v-card {
+  padding: 16px 18px;
+  border-radius: 10px;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+
+.v-card h3 {
+  margin: 0 0 5px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--crimson);
+}
+
+.v-card p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--ink);
+}
+
+.v-card p + p {
+  margin-top: 3px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.contact-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.contact-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 6px;
+  background: var(--porcelain);
+  border: 1px solid var(--emerald);
+  color: var(--emerald);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.map-box {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.map-iframe {
+  width: 100%;
+  height: 300px;
+  border: 0;
+  display: block;
+}
+
+.map-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  font-size: 13px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+}
+
+.map-bar a {
+  color: var(--emerald);
+  font-weight: 700;
+}
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+.site-footer {
+  padding: 32px 0 38px;
+  border-top: 1px solid var(--line);
+  background: var(--porcelain-2);
+  text-align: center;
+}
+
+.footer-logo {
+  height: 52px;
+  width: auto;
+  margin: 0 auto 10px;
+}
+
+.footer-meta {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.footer-credit {
+  margin: 0;
+  font-size: 12px;
+  color: rgba(90, 85, 76, 0.8);
+}
+
+/* =========================================================
+   DESKTOP (>= 860px)
+   ========================================================= */
+@media (min-width: 860px) {
+  .wrap {
+    padding: 0 32px;
+  }
+
+  .header-nav {
+    display: flex;
+  }
+
+  .hero {
+    padding: 52px 0 64px;
+  }
+
+  .hero-layout {
+    grid-template-columns: 1fr 1.05fr;
+    gap: 44px;
+  }
+
+  .osteria-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 32px;
+  }
+
+  .pillars-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .visit-grid {
+    grid-template-columns: 0.92fr 1.08fr;
+    align-items: stretch;
+  }
+
+  .map-iframe {
+    flex: 1;
+    min-height: 340px;
+  }
+}
